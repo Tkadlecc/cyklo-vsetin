@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="cs">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Koloservis Vsetín – moderní redesign + integrované info</title>
+    <!-- Fonts & icons -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Source+Sans+3:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="index.css" />
+    <style>
+
+    </style>
+
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="container nav-row">
+            <div style="display:flex;align-items:center;gap:1rem">
+                <!-- Logo placeholder + new brand name (replaced everywhere the old logotype was used) -->
+                <div class="brand" aria-label="Cyklo Vsetín">
+                    <img src="logo.png" alt="Cyklo Vsetín logo" class="brand-logo">
+                    <span>Cyklo Vsetín</span>
+                </div>
+                <div class="muted small header-tagline">Profesionální servis &amp; prodej kol</div>
+            </div>
+
+            <nav>
+                <ul id="nav-menu">
+                    <li><a href="#home" class="active">Úvod</a></li>
+                    <li><a href="#info">Informace</a></li>
+                    <li><a href="#about">O nás</a></li>
+                    <li><a href="#services">Služby</a></li>
+                    <li><a href="#gallery">Galerie</a></li>
+                    <li><a href="#contact">Kontakt</a></li>
+                </ul>
+            </nav>
+
+            <div style="display:flex;align-items:center;gap:.75rem">
+                <a class="header-cta" href="#contact"><i class="fas fa-phone"></i> Zavolat: +420 739 724 420</a>
+                <div class="burger" id="burgerBtn"><i class="fas fa-bars"></i></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+        <div class="container hero-inner">
+            <h1>Kvalitní servis kol a elektrokol ve Vsetíně</h1>
+            <p class="lead">Rychlost, zkušenost a osobní přístup — provádíme kompletní servis, diagnostiku, repase
+                baterií i prodej kol. Rezervujte termín nebo se zastavte na Ohrada 1851.</p>
+
+            <div class="hero-cta">
+                <!-- Button text changed to "Kontaktujte nás" and still calls scrollToSection('contact') -->
+                <button class="btn-primary" onclick="scrollToSection('contact')"><i
+                        class="fas fa-envelope"></i>&nbsp;Kontaktujte nás</button>
+                <a class="btn-outline" href="#services"><i class="fas fa-wrench"></i>&nbsp;Naše služby</a>
+            </div>
+
+            <div style="margin-top:1.1rem;display:flex;gap:.6rem;flex-wrap:wrap">
+                <span class="badge"><i class="fas fa-shield-alt"></i> Garantované díly</span>
+                <span class="badge"><i class="fas fa-bolt"></i> Servis elektrokol</span>
+                <span class="badge"><i class="fas fa-truck"></i> Expres (na požádání)</span>
+            </div>
+        </div>
+
+        <div class="container" style="display:flex;align-items:center;justify-content:center">
+            <div class="hero-card" aria-hidden="false">
+                <h4>Aktuální info</h4>
+                <p class="muted small">Adresa: <strong>Ohrada 1851, 755 01 Vsetín</strong></p>
+                <p class="muted small">Telefon: <strong>+420 739 724 420</strong></p>
+                <p class="muted small">E-mail: <strong>cyklo-ohrada@email.cz</strong></p>
+                <p class="muted small">Otevírací doba: <strong>Po-Pá 15:30–18:00; So–Ne Zavřeno</strong></p>
+                <a class="small" href="#contact" style="margin-top:.4rem;color:#0B3B2E;font-weight:700"><i
+                        class="fas fa-map-marker-alt"></i>&nbsp;Zobrazit na mapě</a>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- INFO (integrated Zgarba content + vlastní texty) -->
+    <section id="info">
+        <div class="container">
+            <div class="section-title">Informace pro zákazníky</div>
+
+            <div class="info-grid">
+                <div class="info-box">
+                    <p class="subtle">Vzhledem k omezeným kapacitám v sezóně doporučujeme zásadně rezervovat termín
+                        servisu v předstihu. V mimosezóně provádíme důkladné repasy, konzervace a časově náročné
+                        operace — ideální čas pro kompletní servis vašeho kola.</p>
+
+                    <ul class="info-list" style="margin-top:1rem">
+                        <li><strong>Repase baterií pro elektrokola</strong> — bezpečně a odborně.</li>
+                        <li><strong>Servis hydraulických brzd a odpružení</strong> — precizní seřízení.</li>
+                        <li><strong>Seřízení přehazovaček, výměna výpletů, servis nábojů</strong>.</li>
+                        <li><strong>Stavby kol na míru</strong> a montáže komponent.</li>
+                        <li><strong>Možnost expresního servisu</strong> (na vyžádání, příplatek).</li>
+                    </ul>
+
+                    <p class="muted small" style="margin-top:1rem">Na webu provozovatele se občas objevují slevy na
+                        vybrané značky kol. Pokud chcetě aktuální nabídku kol, kontaktujte nás
+                        telefonicky nebo e-mailem.</p>
+                </div>
+
+                <aside class="contact-card">
+                    <div style="display:flex;justify-content:space-between;align-items:center">
+                        <div>
+                            <div class="muted small">Kontakt & adresa</div>
+                            <div style="font-weight:700;margin-top:.25rem">Ohrada 1851, 755 01 Vsetín</div>
+                            <div class="muted small" style="margin-top:.35rem">Tel: <strong>+420 739 724 420</strong>
+                            </div>
+                            <div class="muted small">E-mail: <strong>cyklo-ohrada@email.cz</strong></div>
+                        </div>
+                        <div style="text-align:right">
+                            <div class="muted small">Otevírací doba</div>
+                            <div style="font-weight:700;margin-top:.25rem">Po–Pá 15:30–18:00<br></div>
+                        </div>
+                    </div>
+
+                    <div style="margin-top:1rem">
+                        <a class="btn-outline" href="#contact"><i class="fas fa-envelope"></i>&nbsp;Napište nebo
+                            zavolejte</a>
+                    </div>
+                </aside>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT / WHY CHOOSE US -->
+    <section id="about">
+        <div class="container">
+            <div class="section-title">O nás &amp; Proč si vybrat náš servis</div>
+
+            <div class="about-grid">
+                <div class="why-grid">
+                    <div class="why-item">
+                        <i class="fas fa-user-tie"></i>
+                        <div>
+                            <h4>Profesionální servis</h4>
+                            <p>Odborné opravy, přesné seřízení a dlouhodobá spolehlivost.</p>
+                        </div>
+                    </div>
+
+                    <div class="why-item">
+                        <i class="fas fa-stopwatch"></i>
+                        <div>
+                            <h4>Rychlé vyřízení</h4>
+                            <p>Možnost expresního servisu a efektivní práce v dílně.</p>
+                        </div>
+                    </div>
+
+                    <div class="why-item">
+                        <i class="fas fa-tools"></i>
+                        <div>
+                            <h4>Moderní vybavení</h4>
+                            <p>Špičkové nástroje a diagnostika elektrokol.</p>
+                        </div>
+                    </div>
+
+                    <div class="why-item">
+                        <i class="fas fa-heart"></i>
+                        <div>
+                            <h4>Individuální přístup</h4>
+                            <p>Poradíme s výběrem i úpravami kol dle vašich potřeb.</p>
+                        </div>
+                    </div>
+
+                    <div class="why-item">
+                        <i class="fas fa-certificate"></i>
+                        <div>
+                            <h4>Garance kvality</h4>
+                            <p>Pracujeme s originálními náhradními díly i prověřenými alternativami.</p>
+                        </div>
+                    </div>
+
+                    <div class="why-item">
+                        <i class="fas fa-thumbs-up"></i>
+                        <div>
+                            <h4>Důvěryhodnost</h4>
+                            <p>Spokojení zákazníci a dlouhodobá spolupráce dokazují naši kvalitu.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-img">
+                    <img src="servis.jpeg" alt="Dílna Koloservis">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- SERVICES -->
+    <section id="services">
+        <div class="container">
+            <div class="section-title">Naše služby</div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-cogs"></i>
+                    <h3>Kompletní servis kola</h3>
+                    <p>Kontrola, čištění, kompletní údržba a drobné i rozsáhlé opravy.</p>
+                </div>
+
+                <div class="service-card">
+                    <i class="fas fa-bolt"></i>
+                    <h3>Servis elektrokol</h3>
+                    <p>Diagnostika motoru, řízení, repase baterií a odborné opravy elektrosystému.</p>
+                </div>
+
+                <div class="service-card">
+                    <i class="fas fa-wrench"></i>
+                    <h3>Brzdy &amp; odpružení</h3>
+                    <p>Servis hydrauliky, výměna destiček, údržba vidlic a tlumičů.</p>
+                </div>
+
+                <div class="service-card">
+                    <i class="fas fa-sync-alt"></i>
+                    <h3>Rovnání kol &amp; výplety</h3>
+                    <p>Vycentrování kol, výměna výpletů a opravy nábojů.</p>
+                </div>
+
+                <div class="service-card">
+                    <i class="fas fa-hammer"></i>
+                    <h3>Montáž &amp; stavby kol</h3>
+                    <p>Montáže komponentů, stavby kol na míru a personalizace výbavy.</p>
+                </div>
+
+                <div class="service-card">
+                    <i class="fas fa-battery-half"></i>
+                    <h3>Repase baterií</h3>
+                    <p>Bezpečná repase i kontrola kapacity baterií pro elektrokola.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+    <!-- GALLERY -->
+    <section id="gallery">
+        <div class="container">
+            <div class="section-title">Galerie</div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item"><img src="pozadi.jpg" alt="Oprava kola"></div>
+                <div class="gallery-item"><img src="pozadi.jpg" alt="Servis elektrokola"></div>
+                <div class="gallery-item"><img src="pozadi.jpg" alt="Dílna"></div>
+                <div class="gallery-item"><img src="pozadi.jpg" alt="Komponenty"></div>
+                <div class="gallery-item"><img src="pozadi.jpg" alt="Oprava koloběžky"></div>
+
+                <div class="gallery-item"><img src="logo.png" alt="Zákaznický servis"></div>
+                <div class="gallery-item"><img src="servis.jpeg" alt="Detail opravy"></div>
+                <div class="gallery-item"><img src="pozadi.jpg" alt="Hotové kolo"></div>
+                <div class="gallery-item"><img src="pozadi.jpg" alt="Výplet kola"></div>
+                <div class="gallery-item"><img src="pozadi.jpg" alt="Příjem do servisu"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LIGHTBOX -->
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <span class="lightbox-prev">&#10094;</span>
+        <img id="lightbox-img" class="lightbox-img">
+        <span class="lightbox-next">&#10095;</span>
+    </div>
+
+    <script>
+        const lightbox = document.getElementById("lightbox");
+        const lightboxImg = document.getElementById("lightbox-img");
+        const galleryImgs = Array.from(document.querySelectorAll(".gallery-item img"));
+        let currentIndex = 0;
+
+        function showLightbox(index) {
+            currentIndex = index;
+            lightboxImg.src = galleryImgs[currentIndex].src;
+            lightbox.style.display = "flex";
+        }
+
+        galleryImgs.forEach((img, index) => {
+            img.addEventListener("click", () => showLightbox(index));
+        });
+
+        document.querySelector(".lightbox-close").addEventListener("click", () => {
+            lightbox.style.display = "none";
+        });
+
+        document.querySelector(".lightbox-prev").addEventListener("click", (e) => {
+            e.stopPropagation();
+            currentIndex = (currentIndex - 1 + galleryImgs.length) % galleryImgs.length;
+            lightboxImg.src = galleryImgs[currentIndex].src;
+        });
+
+        document.querySelector(".lightbox-next").addEventListener("click", (e) => {
+            e.stopPropagation();
+            currentIndex = (currentIndex + 1) % galleryImgs.length;
+            lightboxImg.src = galleryImgs[currentIndex].src;
+        });
+
+        lightbox.addEventListener("click", (e) => {
+            if (e.target === lightbox) {
+                lightbox.style.display = "none";
+            }
+        });
+
+        // Optional: keyboard navigation
+        document.addEventListener("keydown", (e) => {
+            if (lightbox.style.display === "flex") {
+                if (e.key === "ArrowLeft") {
+                    currentIndex = (currentIndex - 1 + galleryImgs.length) % galleryImgs.length;
+                    lightboxImg.src = galleryImgs[currentIndex].src;
+                } else if (e.key === "ArrowRight") {
+                    currentIndex = (currentIndex + 1) % galleryImgs.length;
+                    lightboxImg.src = galleryImgs[currentIndex].src;
+                } else if (e.key === "Escape") {
+                    lightbox.style.display = "none";
+                }
+            }
+        });
+    </script>
+
+    <!-- BIKES OFFER SECTION -->
+    <section id="bikes-offer">
+        <div class="container">
+            <div class="section-title">Nabídka kol k prodeji</div>
+            <div class="bikes-grid">
+
+                <!-- Bike Card 1 -->
+                <div class="bike-card">
+                    <a href="https://rockmachinebikes.com/cz-cs/bikes/product/blizzard-trl-70-29/1303" target="_blank">
+                        <div class="bike-image"><img src="1.webp" alt="Rock Machine Blizzard TRL 70-29"></div>
+                        <div class="bike-info">
+                            <h4 class="bike-name">Blizzard TRL 70‑29</h4>
+                            <div class="bike-price">60 990 Kč</div>
+                            <p class="bike-desc">Celoodpružené trailové kolo 29″ — 150/140 mm zdvih, DVO odpružení,
+                                Shimano Deore 1×12, ideální na náročné traily. :contentReference[oaicite:1]{index=1}</p>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Bike Card 2 -->
+                <div class="bike-card">
+                    <a href="https://rockmachinebikes.com/cz-cs/bikes/family/blizzard-50-297/1287" target="_blank">
+                        <div class="bike-image"><img src="2.webp" alt="Rock Machine Blizzard 50 29"> </div>
+                        <div class="bike-info">
+                            <h4 class="bike-name">Blizzard 50 29</h4>
+                            <!-- cena u tohoto modelu není vždy zobrazená — nech prázdnou nebo aktualizuj ručně -->
+                            <div class="bike-price">dle nabídky</div>
+                            <p class="bike-desc">Trailová 29″ – lehké kolo pro všestranné použití (XC/trail). (doplnit
+                                údaje při dostupnosti)</p>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Bike Card 3 -->
+                <div class="bike-card">
+                    <a href="https://rockmachinebikes.com/cz-cs/bikes/product/blizz-cr-70/1917" target="_blank">
+                        <div class="bike-image"><img src="3.webp" alt="Rock Machine Blizz CR 70">
+                        </div>
+                        <div class="bike-info">
+                            <h4 class="bike-name">Blizz CR 70</h4>
+                            <!-- ceny nejsou vždy jasné — můžeš doplnit později -->
+                            <div class="bike-price">info na dotaz</div>
+                            <p class="bike-desc">Tvrdý trail / all‑mountain hardtail — ideální pro kombinaci terénu a
+                                pohodové jízdy. (aktualizuj dle nabídky)</p>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Bike Card 4 -->
+                <div class="bike-card">
+                    <a href="https://rockmachinebikes.com/cz-cs/bikes/product/blizz-crb-50-29/1264" target="_blank">
+                        <div class="bike-image"><img src="4.webp" alt="Rock Machine Blizz CRB 50 29"></div>
+                        <div class="bike-info">
+                            <h4 class="bike-name">Blizz CRB 50‑29</h4>
+                            <div class="bike-price">43 990 Kč</div>
+                            <p class="bike-desc">Lehký karbonový hardtail 29″ s moderní geometrií, ideální jako
+                                univerzální horské kolo. :contentReference[oaicite:2]{index=2}</p>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- … sem můžeš přidat další karty, pokud chceš 5., 6. kolo … -->
+
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- ROCK MACHINE SECTION -->
+    <section id="rockmachine">
+        <div class="container rockmachine-grid">
+            <div class="rockmachine-info">
+                <div class="section-title">Oficiální Rock Machine Servis</div>
+                <p class="subtle">Jsme oficiální servisní partner Rock Machine. Poskytujeme profesionální servis a
+                    podporu pro všechny modely této značky.</p>
+                <a class="btn-outline" href="https://rockmachinebikes.com/cz-cs/dealers/cykloservis-ohrada/1546"
+                    target="_blank">
+                    <i class="fas fa-external-link-alt"></i>&nbsp;Navštívit profil Rock Machine
+                </a>
+            </div>
+            <div class="rockmachine-img">
+                <!-- Obrázek Rock Machine sem vložíš -->
+                <img src="kolo.png" alt="Rock Machine Servis">
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- REVIEWS SECTION -->
+    <section id="reviews" class="reviews">
+        <div class="container">
+            <div class="section-title">Hodnocení zákazníků</div>
+
+            <div class="overall-rating">
+                <span class="star-icon"></span> 5&nbsp;z&nbsp;5&nbsp;hvězdiček&nbsp;–&nbsp;16&nbsp;recenzí
+            </div>
+
+            <div class="reviews-grid">
+
+                <!-- Recenze 1 -->
+                <a href="https://mapy.com/en/letecka?q=cykloservis%20Ohrada&source=firm&id=13579423&ds=2&x=18.0027560&y=49.3305443&z=17"
+                    class="review-card">
+                    <div class="review-header">
+                        <img src="img/reviews/zdenek_zubicek.jpg" alt="" class="review-photo">
+                        <div class="review-meta">
+                            <div class="review-author">Zdeněk Zubíček</div>
+                            <div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-text">
+                        Super servis kol. Vše provedeno precizně. Nic vám nevnucují, jen poradí. Moc děkuji!
+                    </div>
+                </a>
+
+                <!-- Recenze 2 -->
+                <a href="https://mapy.com/en/letecka?q=cykloservis%20Ohrada&source=firm&id=13579423&ds=2&x=18.0027560&y=49.3305443&z=17"
+                    class="review-card">
+                    <div class="review-header">
+                        <img src="img/reviews/kurecka_zdenek.jpg" alt="" class="review-photo">
+                        <div class="review-meta">
+                            <div class="review-author">Kurečka Zdeněk</div>
+                            <div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-text">
+                        Naprostá spokojenost.
+                    </div>
+                </a>
+
+                <!-- Recenze 3 -->
+                <a href="https://mapy.com/en/letecka?q=cykloservis%20Ohrada&source=firm&id=13579423&ds=2&x=18.0027560&y=49.3305443&z=17"
+                    class="review-card">
+                    <div class="review-header">
+                        <img src="img/reviews/zdenek_weiter.jpg" alt="" class="review-photo">
+                        <div class="review-meta">
+                            <div class="review-author">Zdeněk Weiter</div>
+                            <div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-text">
+                        Vstřícné jednání, rychlost, precizní práce. Velké díky.
+                    </div>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <div class="container">
+            <div class="section-title">Kontaktujte nás</div>
+
+            <div class="contact-grid">
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div style="display:flex;gap:.6rem">
+                            <div style="flex:1">
+                                <label for="name">Jméno</label>
+                                <input id="name" name="name" type="text" placeholder="Vaše jméno" required>
+                            </div>
+                            <div style="flex:1">
+                                <label for="phone">Telefon</label>
+                                <input id="phone" name="phone" type="tel" placeholder="+420 ...">
+                            </div>
+                        </div>
+
+                        <label for="email">E-mail</label>
+                        <input id="email" name="email" placeholder="vas@email.cz" required>
+
+                        <label for="msg">Zpráva / Poznámka k servisu</label>
+                        <textarea id="msg" name="message" rows="5" placeholder="Napište nám co potřebujete..."
+                            required></textarea>
+
+
+                        <div style="margin-bottom:1rem">
+                            <input type="checkbox" id="gdpr" required>
+                            <label for="gdpr" class="small">Souhlasím se zpracováním osobních údajů pro účely vyřízení
+                                poptávky.
+                                <a href="gdpr.html">Více informací</a></label>
+                        </div>
+
+
+                        <div style="display:flex;gap:.6rem;align-items:center">
+                            <button type="submit">Odeslat</button>
+                            <div class="muted small">Nebo volejte: <strong>+420 739 724 420</strong></div>
+                        </div>
+
+                    </form>
+                </div>
+
+                <aside>
+                    <div class="info-box" style="margin-bottom:1rem">
+                        <h4 style="margin-bottom:.5rem">Adresa & mapa</h4>
+                        <div class="muted small">Ohrada 1851, 755 01 Vsetín</div>
+
+                        <iframe src="https://www.google.com/maps?q=Ohrada+1851+Vsetin&output=embed"
+                            class="contact-map-iframe" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <!-- FOOTER -->
+    <footer>
+        <!-- IDENTITA PROVOZOVATELE (právní informace) -->
+        <section id="legal" style=" padding:2rem 0;">
+            <div class="container">
+                <h3>Právní informace</h3>
+                <p><strong>Název firmy:</strong> Cyklo servis Ohrada, Vsetín</p>
+                <p><strong>IČO:</strong> 05072832</p>
+                <p><strong>DIČ:</strong> CZ05072832</p>
+                <p><strong>Sídlo:</strong> Ohrada 1851, 755 01 Vsetín</p>
+                <p><strong>Telefon:</strong> +420 739 724 420</p>
+                <p><strong>E-mail:</strong> <a href="mailto:cyklo-ohrada@email.cz">cyklo-ohrada@email.cz</a></p>
+                <p><strong>Živnostenský rejstřík:</strong> Volná živnost, zapsaná u živnostenského úřadu Vsetín</p>
+                <p><strong>Ochrana osobních údajů a cookies:</strong>
+                    Prohlížením této stránky souhlasíte se <a href="gdpr.html">zásadami zpracování osobních údajů</a> a
+                    používáním cookies.</p>
+            </div>
+        </section>
+
+
+        <div class="container footer-inner">
+            <div>&copy; <strong>Cyklo servis Ohrada, Vsetín</strong> – Všechna práva vyhrazena.</div>
+            <div style="display:flex;align-items:center;gap:.6rem">
+                <div class="muted small">Sledujte nás</div>
+                <div class="socials">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div style="margin-top:.5rem">
+                <a href="#legal" style="font-size:.85rem; color:#0B3B2E;">Právní informace & GDPR</a>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Minimal JS -->
+    <script>
+        // mobile burger toggle
+        const burger = document.getElementById('burgerBtn');
+        const nav = document.getElementById('nav-menu');
+        burger && burger.addEventListener('click', () => {
+            nav.style.display = nav.style.display === 'flex' ? 'none' : 'flex';
+            nav.style.flexDirection = 'column';
+            nav.style.background = 'white';
+            nav.style.padding = '0.75rem';
+            nav.style.position = 'absolute';
+            nav.style.right = '1rem';
+            nav.style.top = '64px';
+            nav.style.borderRadius = '8px';
+            nav.style.boxShadow = '0 12px 30px rgba(10,30,30,0.06)';
+        });
+
+        // scrollToSection helper — smooth scroll and offset for fixed header
+        function scrollToSection(id) {
+            const el = document.getElementById(id);
+            const header = document.querySelector('header');
+            if (!el) return;
+            const headerHeight = header ? header.offsetHeight : 0;
+            const rect = el.getBoundingClientRect();
+            const targetY = window.scrollY + rect.top - headerHeight - 12; // small offset
+            window.scrollTo({ top: targetY, behavior: 'smooth' });
+            // update nav active state
+            document.querySelectorAll('nav a').forEach(x => x.classList.remove('active'));
+            const navLink = document.querySelector(`nav a[href="#${id}"]`);
+            if (navLink) navLink.classList.add('active');
+        }
+
+        // smooth scroll and active nav highlight for navigation links
+        document.querySelectorAll('nav a').forEach(a => {
+            a.addEventListener('click', (e) => {
+                e.preventDefault();
+                document.querySelectorAll('nav a').forEach(x => x.classList.remove('active'));
+                a.classList.add('active');
+                const id = a.getAttribute('href').replace('#', '');
+                const el = document.getElementById(id);
+                if (el) {
+                    const header = document.querySelector('header');
+                    const headerHeight = header ? header.offsetHeight : 0;
+                    const rect = el.getBoundingClientRect();
+                    const targetY = window.scrollY + rect.top - headerHeight - 12;
+                    window.scrollTo({ top: targetY, behavior: 'smooth' });
+                }
+            });
+        });
+
+        // form submit (fake)
+        const form = document.getElementById('contactForm');
+        form && form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Děkujeme! Vaše poptávka byla odeslána. Ozveme se co nejdříve.');
+            form.reset();
+        });
+        form && form.addEventListener('submit', (e) => {
+            const gdprCheckbox = document.getElementById('gdpr');
+            if (!gdprCheckbox.checked) {
+                alert('Pro odeslání musíte souhlasit se zpracováním osobních údajů.');
+                return;
+            }
+            e.preventDefault();
+            alert('Děkujeme! Vaše poptávka byla odeslána. Ozveme se co nejdříve.');
+            form.reset();
+        });
+
+
+        // highlight nav on scroll
+        const sections = document.querySelectorAll('section[id]');
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(s => {
+                const top = s.getBoundingClientRect().top;
+                if (top <= 120 && top > -400) current = s.id;
+            });
+            document.querySelectorAll('nav a').forEach(a => {
+                a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+            });
+        });
+    </script>
+
+
+
+
+
+
+</body>
+
+</html>
